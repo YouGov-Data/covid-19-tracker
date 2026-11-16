@@ -33,21 +33,13 @@ The files contain anonymised respondent level data files from surveys conducted 
 
 [yougov.co.uk/covid-19](https://yougov.co.uk/covid-19)
 
-## Imperial College London - Study Dashboard
-
-[coviddatahub.com](http://coviddatahub.com)
-
 ## Contact
 
 public@yougov.com
 
-## Institute of Global Health Innovation Imperial College London – Big Data Analytics Unit
-
-[imperial.ac.uk/centre-for-health-policy/our-work/e-health-and-analytics/big-data-and-analytical-unit-bdau/](https://www.imperial.ac.uk/centre-for-health-policy/our-work/e-health-and-analytics/big-data-and-analytical-unit-bdau/)
-
 ## Imperial College London – ICL-YouGov Survey Development
 
-ICL-YouGov Global Survey development of measures is led by [Sarah P. Jones](www.linkedin.com/in/sarah-jones-mhintelligence/) of Imperial College London’s Institute of Global Health Innovation ([ORCID](https://orcid.org/0000-0002-8344-2634)). Survey questions have been contributed and adapted from collaborative sources, please see coviddatahub.com for a list of contributors..
+ICL-YouGov Global Survey development of measures was led by [Sarah P. Jones](www.linkedin.com/in/sarah-jones-mhintelligence/) of Imperial College London’s Institute of Global Health Innovation . Survey questions have been contributed and adapted from collaborative sources.
 
 ## Other sources of data
 - [World Economic Forum](https://intelligence.weforum.org/topics/a1G0X000006O6EHUA0?tab=data)
